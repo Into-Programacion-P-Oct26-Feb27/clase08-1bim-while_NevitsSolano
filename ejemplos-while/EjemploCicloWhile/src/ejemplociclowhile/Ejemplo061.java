@@ -33,3 +33,10 @@ public class Ejemplo061 {
         }
     }
 }
+
+
+/*
+Este ejercicio nos permite determinar si el ciclo continúa ejecutandose y
+repetiendose infinitamente o a traves de una condición dada podemos finalizar y
+salir del ciclo.
+*/
